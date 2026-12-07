@@ -60,16 +60,20 @@ flowchart LR
 
 ## Screenshots
 
-![Passenger app: metered fare to Burgas Airport](screenshots/passenger-metered-fare.webp)
+<img src="screenshots/passenger-metered-fare.webp" alt="Passenger app: metered fare to Burgas Airport" width="300">
+
 Passenger app: a trip to Burgas Airport on the meter, priced with the day tariff.
 
-![Passenger app: fixed price airport transfer](screenshots/passenger-airport-transfer.webp)
+<img src="screenshots/passenger-airport-transfer.webp" alt="Passenger app: fixed price airport transfer" width="300">
+
 Fixed-price transfer with flight number, number of passengers and child seat.
 
-![Passenger app: the taxi is 300 m away](screenshots/passenger-car-arriving.webp)
+<img src="screenshots/passenger-car-arriving.webp" alt="Passenger app: the taxi is 300 m away" width="300">
+
 The arriving car with make, colour and plate, and the notice when it is 300 m away.
 
-![Driver app: incoming order with countdown](screenshots/driver-incoming-order.webp)
+<img src="screenshots/driver-incoming-order.webp" alt="Driver app: incoming order with countdown" width="300">
+
 Driver tablet: incoming order with the distance to the address and a countdown.
 
 ![Console: day and night tariffs](screenshots/console-tariffs.webp)
